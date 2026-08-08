@@ -1,0 +1,1 @@
+Интернет-магазин (пет-проект) по продаже настольных игр. Стек - next, typescript, tanstack query, shadcn UI, postgres, supabase, prisma, docker, vitest, react testing library, nest,js (node.js), typeORM, jwt auth (passport).
