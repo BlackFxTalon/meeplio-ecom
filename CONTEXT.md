@@ -61,5 +61,9 @@ A time-limited claim on a Game quantity for an Order awaiting Payment. Reserved 
 _Avoid_: Hold, lock
 
 **Stock**:
-The saleable quantity currently available for a Game, without warehouse- or location-level modelling.
+The quantity state for a Game: on-hand quantity physically represented by the demo store, quantity reserved by unpaid Orders, and available quantity (`on-hand - reserved`) that may be added to new Orders. No warehouse or location dimension exists.
 _Avoid_: Inventory, warehouse balance
+
+**Stock Adjustment**:
+An append-only, reasoned change to a Game's on-hand Stock made by an Administrator.
+_Avoid_: Stock edit, balance overwrite
